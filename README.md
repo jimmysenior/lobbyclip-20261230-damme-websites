@@ -105,6 +105,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://dualmonitorbackgrounds.com](https://dualmonitorbackgrounds.com/) : Welcome to the largest dedicated dual monitor backgrounds website on the internet. Dual monitor backgrounds (AKA dual screen wallpapers) are backgrounds that span two screens 🖥 🖥
 
 ## E : 
+* [https://www.eattheearthguide.fyi](https://www.eattheearthguide.fyi/) : Free independent Eat the Earth fan guide with a utensil calculator and local cake checklist.
 * [https://explainshell.com](https://explainshell.com/) : Write down a command-line to see the help text that matches each argument. :shell:
 * [http://ecomputernotes.com](http://ecomputernotes.com/) : For learning many cool stuff related to computers like networking, web development, programming etc.
 * [https://www.ecosia.org](https://www.ecosia.org/) : Search engine which plants a tree with the revenue from ads... Sounds good to our environment. :seedling:
